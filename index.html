@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for Star Shot (vn.daemonstack.starshot) by DAEMON STACK.">
+  <meta name="theme-color" content="#05081a">
+  <title>Privacy Policy — Star Shot | DAEMON STACK</title>
+  <style>
+    :root {
+      --bg-top: #040717;
+      --bg-mid: #0d1638;
+      --bg-bot: #070c24;
+      --card-bg: rgba(12, 21, 52, 0.82);
+      --card-border: rgba(110, 231, 255, 0.24);
+      --subcard-bg: rgba(7, 13, 35, 0.62);
+      --text-main: #eef4ff;
+      --text-muted: #b3c4e6;
+      --accent-cyan: #6ee7ff;
+      --accent-gold: #ffd966;
+      --accent-violet: #a87ffb;
+      --badge-bg: rgba(168, 127, 251, 0.16);
+      --shadow: 0 24px 64px rgba(2, 4, 16, 0.62);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text-main);
+      background:
+        radial-gradient(circle at 14% 12%, rgba(110, 231, 255, 0.16), transparent 36%),
+        radial-gradient(circle at 86% 20%, rgba(168, 127, 251, 0.18), transparent 36%),
+        radial-gradient(circle at 72% 84%, rgba(255, 217, 102, 0.11), transparent 38%),
+        linear-gradient(165deg, var(--bg-top) 0%, var(--bg-mid) 52%, var(--bg-bot) 100%);
+      background-attachment: fixed;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      padding: 28px 16px 56px;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 26px;
+      padding: 28px 28px 24px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      margin-bottom: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent-cyan), var(--accent-violet), var(--accent-gold));
+      opacity: 0.95;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .star-emblem {
+      width: 56px;
+      height: 56px;
+      border-radius: 16px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 35% 30%, #1c2d6e 0%, #0a1130 68%, #040717 100%);
+      border: 1.5px solid rgba(255, 217, 102, 0.48);
+      box-shadow: 0 0 24px rgba(168, 127, 251, 0.32), inset 0 0 14px rgba(110, 231, 255, 0.18);
+    }
+
+    .star-emblem svg {
+      width: 38px;
+      height: 38px;
+      display: block;
+    }
+
+    .eyebrow {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin: 0 0 4px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.55rem, 3vw, 2.1rem);
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(4, 8, 24, 0.78);
+      border: 1px solid rgba(110, 231, 255, 0.28);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .lang-btn:hover {
+      color: var(--text-main);
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(139, 92, 246, 0.45);
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .meta-pill {
+      background: var(--subcard-bg);
+      border: 1px solid rgba(110, 231, 255, 0.16);
+      border-radius: 14px;
+      padding: 10px 14px;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .meta-val {
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--text-main);
+      word-break: break-word;
+    }
+
+    .meta-val small {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .meta-val code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88rem;
+      color: var(--accent-gold);
+    }
+
+    .policy-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      margin-bottom: 22px;
+    }
+
+    .lang-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid rgba(110, 231, 255, 0.16);
+    }
+
+    .lang-tag {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--accent-cyan);
+      border: 1px solid rgba(110, 231, 255, 0.35);
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .summary-callout {
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.16), rgba(168, 127, 251, 0.14));
+      border: 1px solid rgba(255, 217, 102, 0.3);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      font-size: 0.97rem;
+    }
+
+    .summary-callout strong {
+      color: var(--accent-gold);
+    }
+
+    section.policy-section h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      margin: 24px 0 8px;
+      padding-top: 6px;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    section.policy-section h2:first-of-type {
+      margin-top: 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-main);
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+      color: var(--text-main);
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    li strong {
+      color: #ffffff;
+    }
+
+    code.inline {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: rgba(4, 8, 24, 0.72);
+      border: 1px solid rgba(110, 231, 255, 0.22);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--accent-gold);
+    }
+
+    a {
+      color: var(--accent-cyan);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(110, 231, 255, 0.45);
+    }
+
+    a:hover {
+      color: #ffffff;
+      border-bottom-color: #ffffff;
+    }
+
+    .contact-box {
+      background: var(--subcard-bg);
+      border: 1px solid rgba(110, 231, 255, 0.2);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-top: 10px;
+    }
+
+    .contact-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      margin-top: 12px;
+    }
+
+    /* Crawler-safe visibility toggling: English stays visible by default on initial load */
+    body.mode-en #policy-vi {
+      display: none;
+    }
+
+    body.mode-vi #policy-en {
+      display: none;
+    }
+
+    body.mode-both #policy-en,
+    body.mode-both #policy-vi {
+      display: block;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 16px 10px 40px;
+      }
+
+      .hero,
+      .policy-card {
+        padding: 20px 18px;
+        border-radius: 20px;
+      }
+
+      .lang-switch {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .lang-btn {
+        flex: 1;
+        text-align: center;
+        padding: 8px 8px;
+        font-size: 0.84rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #111827;
+        padding: 0;
+      }
+
+      .hero,
+      .policy-card,
+      .meta-pill,
+      .summary-callout,
+      .contact-box {
+        background: #ffffff;
+        color: #111827;
+        border-color: #d1d5db;
+        box-shadow: none;
+        backdrop-filter: none;
+      }
+
+      .lang-switch,
+      .star-emblem {
+        display: none;
+      }
+
+      section.policy-section h2,
+      .eyebrow,
+      .lang-tag,
+      a {
+        color: #1e3a8a;
+      }
+
+      p,
+      li,
+      .meta-val,
+      .meta-val small,
+      .meta-label,
+      footer {
+        color: #111827;
+      }
+
+      .meta-val code,
+      code.inline {
+        color: #111827;
+        background: #f3f4f6;
+        border-color: #d1d5db;
+      }
+
+      body.mode-en #policy-vi,
+      body.mode-vi #policy-en {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body class="mode-en">
+  <main class="container">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand-row">
+          <div class="star-emblem" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="comet-trail" x1="8" y1="54" x2="40" y2="24" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#6ee7ff" stop-opacity="0"/>
+                  <stop offset="55%" stop-color="#a87ffb" stop-opacity="0.72"/>
+                  <stop offset="100%" stop-color="#ffd966" stop-opacity="0.98"/>
+                </linearGradient>
+                <radialGradient id="astral-core" cx="42%" cy="38%" r="58%">
+                  <stop offset="0%" stop-color="#fff9db"/>
+                  <stop offset="45%" stop-color="#ffd966"/>
+                  <stop offset="100%" stop-color="#ff8a4c"/>
+                </radialGradient>
+              </defs>
+              <path d="M10 54 C19 42, 26 32, 39 21 L44 27 C34 39, 24 46, 10 54 Z" fill="url(#comet-trail)"/>
+              <circle cx="41" cy="24" r="13.5" fill="url(#astral-core)" stroke="#ffffff" stroke-opacity="0.75" stroke-width="1.5"/>
+              <path d="M41 14 L43.6 21.4 L51 24 L43.6 26.6 L41 34 L38.4 26.6 L31 24 L38.4 21.4 Z" fill="#ffffff" fill-opacity="0.95"/>
+              <circle cx="17" cy="18" r="2.2" fill="#6ee7ff"/>
+              <circle cx="52" cy="46" r="1.8" fill="#a87ffb"/>
+            </svg>
+          </div>
+          <div>
+            <p class="eyebrow">DAEMON STACK</p>
+            <h1 id="page-title">Star Shot — Privacy Policy</h1>
+          </div>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn" data-mode="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-mode="vi" aria-pressed="false">Tiếng Việt</button>
+          <button type="button" class="lang-btn" data-mode="both" aria-pressed="false">Both</button>
+        </div>
+      </div>
+
+      <div class="meta-grid">
+        <div class="meta-pill">
+          <span class="meta-label">Application</span>
+          <span class="meta-val">Star Shot<small>Star Shot – Bắn Bóng Tinh Tú</small></span>
+        </div>
+        <div class="meta-pill">
+          <span class="meta-label">Package ID</span>
+          <span class="meta-val"><code>vn.daemonstack.starshot</code></span>
+        </div>
+        <div class="meta-pill">
+          <span class="meta-label">Developer</span>
+          <span class="meta-val">DAEMON STACK</span>
+        </div>
+        <div class="meta-pill">
+          <span class="meta-label">Effective / Last Updated</span>
+          <span class="meta-val">December 5, 2026</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ENGLISH VERSION -->
+    <section id="policy-en" class="policy-card policy-section" lang="en">
+      <div class="lang-banner">
+        <span class="lang-tag">English Version</span>
+        <span style="color: var(--text-muted); font-size: 0.88rem;">Applies to Android &amp; Google Play distribution</span>
+      </div>
+
+      <div class="summary-callout">
+        <strong>At a glance:</strong> Star Shot is an offline single-player arcade game. The current release does <strong>not</strong> require registration or login, does <strong>not</strong> display third-party ads or offer in-app purchases, and does <strong>not</strong> collect, transmit, sell, or share any personal data. All game progress is stored strictly on your device.
+      </div>
+
+      <h2>1. Overview</h2>
+      <p>
+        This Privacy Policy explains how <strong>DAEMON STACK</strong> ("we", "our", or "us") handles information when you install or play the mobile game <strong>Star Shot</strong> (also localized in Vietnamese as <strong>Star Shot – Bắn Bóng Tinh Tú</strong>; Android Package ID: <code class="inline">vn.daemonstack.starshot</code>). By using Star Shot, you acknowledge the privacy practices described on this page.
+      </p>
+
+      <h2>2. Information Collection and Use</h2>
+      <p>
+        Star Shot is engineered with a privacy-first offline architecture. We do <strong>not</strong> require user accounts or sign-in, and we do <strong>not</strong> collect, transmit to external servers, store remotely, sell, or share any personally identifiable information or device data, including:
+      </p>
+      <ul>
+        <li>Personal identifiers (name, email address, phone number, or physical address);</li>
+        <li>Device or advertising identifiers (Google Advertising ID / AAID, IMEI, MAC address, or Android ID);</li>
+        <li>Precise or approximate location data, usage telemetry, network-transmitted crash logs, contacts, photos, or files.</li>
+      </ul>
+
+      <h2>3. Local Device Storage &amp; Data Deletion</h2>
+      <p>
+        To preserve your gameplay progression and preferences across play sessions, Star Shot saves non-personal game state strictly locally inside the application's private sandbox storage on your device (in the local configuration file <code class="inline">ball_breach_save.cfg</code>). Locally stored non-personal data includes:
+      </p>
+      <ul>
+        <li>Campaign level progression across all 7 chapters (up to 50 levels), star ratings, bonus rush milestones, and collected Astral Tower mural pieces;</li>
+        <li>High streaks, quest tier rewards, in-game gold coin balances, and booster item counts;</li>
+        <li>Unlocked and equipped star balls and comet trails;</li>
+        <li>Local user preferences: audio toggles (music/SFX), vibration toggle, control mode (buttons or joystick), control handedness (left or right), and display language (English or Vietnamese).</li>
+      </ul>
+      <p>
+        <strong>How to delete your data:</strong> Because all game data resides exclusively on your device and is never uploaded to any server, you can permanently delete all saved Star Shot data at any time via <em>Android Settings &rarr; Apps &rarr; Star Shot &rarr; Storage &rarr; Clear data</em>, or by uninstalling the application from your device.
+      </p>
+
+      <h2>4. Permissions &amp; Offline Operation</h2>
+      <p>
+        Star Shot operates completely offline and requires no internet connection to play. The Android package requests only the standard, non-sensitive <code class="inline">android.permission.VIBRATE</code> permission strictly to provide optional haptic vibration feedback during gameplay impacts (which can be disabled at any time in the in-game Settings menu). The app does not request access to sensitive permissions such as camera, microphone, contacts, location, phone state, or external media storage.
+      </p>
+
+      <h2>5. Third-Party Services &amp; Advertising</h2>
+      <p>
+        The current release of Star Shot contains <strong>no</strong> third-party advertising networks, <strong>no</strong> third-party analytics or crash-reporting SDKs, <strong>no</strong> in-app purchase billing SDKs, and <strong>no</strong> behavioral tracking tools. Please note that when you install or update the app via Google Play Store, Google may independently collect standard platform distribution or installation diagnostics under Google's own privacy policy.
+      </p>
+      <p>
+        If any future update to Star Shot introduces optional online features, advertising SDKs, or other third-party services, we will update this Privacy Policy and our Google Play Data Safety disclosures prior to releasing that update.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        We do not knowingly collect, solicit, or store personal information from children or users of any age. Because Star Shot collects zero personal data, shows no third-party ads, and does not communicate with external servers, it complies with applicable children's privacy regulations (including COPPA and GDPR-K) as well as Google Play Families and User Data policies.
+      </p>
+
+      <h2>7. Data Security &amp; User Rights</h2>
+      <p>
+        All saved gameplay data is isolated inside your Android operating system's application sandbox and is never transmitted over any network by Star Shot. Because we do not hold or process any personal data on remote servers, you retain complete, direct control over your local data under privacy frameworks such as the GDPR and CCPA.
+      </p>
+
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time—for example, when adding new gameplay features or updating regulatory disclosures. Any revisions will be posted on this page with an updated <em>Effective / Last Updated</em> date shown at the top.
+      </p>
+
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have any questions, privacy inquiries, or feedback regarding Star Shot or this Privacy Policy, please contact us:
+      </p>
+      <div class="contact-box">
+        <p><strong>Developer:</strong> DAEMON STACK</p>
+        <p><strong>Application:</strong> Star Shot (<code class="inline">vn.daemonstack.starshot</code>)</p>
+        <p><strong>Support Email:</strong> <a href="mailto:alpha.lloyd1368@gmail.com">alpha.lloyd1368@gmail.com</a></p>
+      </div>
+    </section>
+
+    <!-- VIETNAMESE VERSION -->
+    <section id="policy-vi" class="policy-card policy-section" lang="vi">
+      <div class="lang-banner">
+        <span class="lang-tag">Phiên bản Tiếng Việt</span>
+        <span style="color: var(--text-muted); font-size: 0.88rem;">Áp dụng cho ứng dụng Android trên Google Play &bull; Ngày 05 tháng 12 năm 2026</span>
+      </div>
+
+      <div class="summary-callout">
+        <strong>Tóm tắt nhanh:</strong> Star Shot là tựa game arcade chơi đơn ngoại tuyến (offline). Phiên bản hiện tại <strong>không</strong> yêu cầu đăng ký hay đăng nhập, <strong>không</strong> hiển thị quảng cáo bên thứ ba hay thanh toán trong ứng dụng, và <strong>không</strong> thu thập, truyền ra ngoài, bán hay chia sẻ bất kỳ dữ liệu cá nhân nào. Mọi tiến trình chơi được lưu hoàn toàn cục bộ trên thiết bị của bạn.
+      </div>
+
+      <h2>1. Giới thiệu chung</h2>
+      <p>
+        Chính sách Bảo mật này giải thích cách <strong>DAEMON STACK</strong> ("chúng tôi") xử lý thông tin khi bạn cài đặt và chơi trò chơi di động <strong>Star Shot</strong> (tên hiển thị tiếng Việt: <strong>Star Shot – Bắn Bóng Tinh Tú</strong>; Mã gói Android / Package ID: <code class="inline">vn.daemonstack.starshot</code>). Khi sử dụng Star Shot, bạn xác nhận đã đọc và hiểu các nguyên tắc bảo mật nêu trên trang này.
+      </p>
+
+      <h2>2. Thu thập và sử dụng thông tin</h2>
+      <p>
+        Star Shot được thiết kế theo kiến trúc ngoại tuyến ưu tiên quyền riêng tư. Trò chơi <strong>không</strong> yêu cầu tạo tài khoản và <strong>không</strong> thu thập, gửi lên máy chủ ngoài, lưu trữ từ xa, bán hoặc chia sẻ bất kỳ thông tin nhận dạng cá nhân hay dữ liệu thiết bị nào, bao gồm:
+      </p>
+      <ul>
+        <li>Thông tin cá nhân (họ tên, địa chỉ email, số điện thoại, địa chỉ cư trú);</li>
+        <li>Mã định danh thiết bị hoặc mã quảng cáo (Google Advertising ID / AAID, IMEI, địa chỉ MAC, Android ID);</li>
+        <li>Dữ liệu vị trí chính xác hoặc tương đối, nhật ký hành vi người dùng, báo cáo lỗi gửi qua mạng, danh bạ, hình ảnh hay tệp tin trên máy.</li>
+      </ul>
+
+      <h2>3. Lưu trữ cục bộ trên thiết bị &amp; Xóa dữ liệu</h2>
+      <p>
+        Để giữ nguyên tiến trình màn chơi và tùy chỉnh cá nhân giữa các lần mở game, Star Shot chỉ lưu trạng thái trò chơi phi cá nhân ngay trong vùng nhớ riêng (sandbox) của ứng dụng trên thiết bị (tại tệp cấu hình cục bộ <code class="inline">ball_breach_save.cfg</code>). Dữ liệu lưu tại máy bao gồm:
+      </p>
+      <ul>
+        <li>Tiến độ vượt qua 7 chương (tối đa 50 màn chơi), số sao đạt được, cột mốc màn thưởng nhanh và các mảnh ghép Bức tranh Tháp Tinh Tú đã thu thập;</li>
+        <li>Kỷ lục chuỗi thắng, bậc phần thưởng nhiệm vụ, lượng vàng trong game và số lượng vật phẩm hỗ trợ;</li>
+        <li>Các loại bóng tinh tú và đuôi sao băng đã mở khóa hoặc đang trang bị;</li>
+        <li>Tùy chọn cài đặt cục bộ: bật/tắt âm thanh (nhạc nền/hiệu ứng), bật/tắt rung phản hồi, chế độ điều khiển (Nút bấm hoặc Joystick), tay thuận (Trái hoặc Phải) và ngôn ngữ hiển thị (Tiếng Việt hoặc Tiếng Anh).</li>
+      </ul>
+      <p>
+        <strong>Cách xóa dữ liệu:</strong> Vì toàn bộ dữ liệu chỉ nằm trên thiết bị của bạn và không bao giờ được tải lên máy chủ nào, bạn có thể xóa vĩnh viễn mọi dữ liệu Star Shot bất cứ lúc nào bằng cách vào <em>Cài đặt Android &rarr; Ứng dụng &rarr; Star Shot &rarr; Lưu trữ &rarr; Xóa dữ liệu</em>, hoặc gỡ cài đặt ứng dụng khỏi điện thoại.
+      </p>
+
+      <h2>4. Quyền truy cập &amp; Hoạt động ngoại tuyến</h2>
+      <p>
+        Star Shot hoạt động hoàn toàn ngoại tuyến và không yêu cầu kết nối Internet để chơi. Gói ứng dụng Android chỉ sử dụng duy nhất quyền hệ thống thông thường không nhạy cảm là <code class="inline">android.permission.VIBRATE</code> nhằm tạo hiệu ứng rung xúc giác tùy chọn khi bóng va chạm trong lúc chơi (bạn có thể tắt hoàn toàn trong phần Cài đặt của game). Ứng dụng không yêu cầu bất kỳ quyền nhạy cảm nào như máy ảnh (Camera), micro, danh bạ, vị trí địa lý, trạng thái cuộc gọi hay bộ nhớ phương tiện ngoài.
+      </p>
+
+      <h2>5. Dịch vụ bên thứ ba &amp; Quảng cáo</h2>
+      <p>
+        Phiên bản Star Shot hiện tại <strong>không</strong> tích hợp mạng quảng cáo bên thứ ba, <strong>không</strong> gắn bộ công cụ phân tích hay gửi log lỗi (analytics SDK), <strong>không</strong> tích hợp cổng thanh toán trong ứng dụng (IAP) và <strong>không</strong> theo dõi hành vi người dùng. Lưu ý rằng khi bạn tải hoặc cập nhật trò chơi qua Cửa hàng Google Play, bản thân Google Play có thể thu thập dữ liệu phân phối/chẩn đoán kỹ thuật tiêu chuẩn theo chính sách bảo mật riêng của Google.
+      </p>
+      <p>
+        Nếu các bản cập nhật trong tương lai của Star Shot bổ sung tính năng trực tuyến tùy chọn, quảng cáo hoặc dịch vụ bên thứ ba, chúng tôi sẽ cập nhật Chính sách Bảo mật này cũng như phần khai báo An toàn dữ liệu (Data Safety) trên Google Play Console trước khi phát hành bản cập nhật đó.
+      </p>
+
+      <h2>6. Quyền riêng tư của trẻ em</h2>
+      <p>
+        Chúng tôi không chủ đích thu thập, yêu cầu hay lưu trữ thông tin cá nhân từ trẻ em hoặc người dùng ở bất kỳ độ tuổi nào. Do Star Shot không thu thập dữ liệu cá nhân, không hiển thị quảng cáo bên thứ ba và không kết nối máy chủ ngoài, trò chơi tuân thủ đầy đủ các quy định bảo vệ quyền riêng tư trẻ em hiện hành (bao gồm COPPA và GDPR-K) cũng như chính sách Gia đình và Dữ liệu người dùng của Google Play.
+      </p>
+
+      <h2>7. Bảo mật dữ liệu &amp; Quyền của người dùng</h2>
+      <p>
+        Toàn bộ dữ liệu lưu trạng thái trò chơi được cách ly an toàn trong hộp cát (application sandbox) tiêu chuẩn của hệ điều hành Android và hoàn toàn không bị Star Shot truyền tải qua mạng. Vì chúng tôi không nắm giữ hay xử lý dữ liệu cá nhân trên máy chủ từ xa, bạn hoàn toàn làm chủ dữ liệu cục bộ trên thiết bị của mình theo tinh thần các quy định như GDPR và CCPA.
+      </p>
+
+      <h2>8. Thay đổi Chính sách Bảo mật</h2>
+      <p>
+        Chúng tôi có thể cập nhật Chính sách Bảo mật này theo thời gian khi trò chơi bổ sung tính năng mới hoặc cần điều chỉnh thông tin tuân thủ pháp lý. Mọi thay đổi sẽ được đăng tải công khai ngay tại trang này kèm mốc thời gian <em>Cập nhật gần nhất</em> mới ở đầu trang.
+      </p>
+
+      <h2>9. Liên hệ</h2>
+      <p>
+        Nếu bạn có bất kỳ câu hỏi, yêu cầu về quyền riêng tư hoặc góp ý nào liên quan đến Star Shot và Chính sách Bảo mật này, vui lòng liên hệ với chúng tôi:
+      </p>
+      <div class="contact-box">
+        <p><strong>Nhà phát triển:</strong> DAEMON STACK</p>
+        <p><strong>Ứng dụng:</strong> Star Shot (<code class="inline">vn.daemonstack.starshot</code>)</p>
+        <p><strong>Email hỗ trợ:</strong> <a href="mailto:alpha.lloyd1368@gmail.com">alpha.lloyd1368@gmail.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 DAEMON STACK &mdash; Star Shot (<code class="inline">vn.daemonstack.starshot</code>)
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var body = document.body;
+      var pageTitle = document.getElementById("page-title");
+      var buttons = document.querySelectorAll(".lang-btn[data-mode]");
+
+      function setMode(mode) {
+        if (mode !== "en" && mode !== "vi" && mode !== "both") {
+          mode = "en";
+        }
+        body.classList.remove("mode-en", "mode-vi", "mode-both");
+        body.classList.add("mode-" + mode);
+
+        for (var i = 0; i < buttons.length; i++) {
+          var btn = buttons[i];
+          var active = btn.getAttribute("data-mode") === mode;
+          btn.setAttribute("aria-pressed", active ? "true" : "false");
+        }
+
+        if (pageTitle) {
+          if (mode === "vi") {
+            pageTitle.textContent = "Star Shot — Chính Sách Bảo Mật";
+            document.title = "Chính Sách Bảo Mật — Star Shot | DAEMON STACK";
+          } else if (mode === "both") {
+            pageTitle.textContent = "Star Shot — Privacy Policy / Chính Sách Bảo Mật";
+            document.title = "Privacy Policy — Star Shot | DAEMON STACK";
+          } else {
+            pageTitle.textContent = "Star Shot — Privacy Policy";
+            document.title = "Privacy Policy — Star Shot | DAEMON STACK";
+          }
+        }
+      }
+
+      for (var j = 0; j < buttons.length; j++) {
+        buttons[j].addEventListener("click", function () {
+          setMode(this.getAttribute("data-mode"));
+        });
+      }
+
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var qLang = params.get("lang");
+        var hash = (window.location.hash || "").replace("#", "").toLowerCase();
+        if (qLang === "vi" || qLang === "both" || qLang === "en") {
+          setMode(qLang);
+        } else if (hash === "vi" || hash === "policy-vi") {
+          setMode("vi");
+        } else if (hash === "both") {
+          setMode("both");
+        }
+      } catch (err) {
+        setMode("en");
+      }
+    })();
+  </script>
+</body>
+</html>
